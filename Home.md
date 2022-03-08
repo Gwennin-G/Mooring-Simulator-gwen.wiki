@@ -1,6 +1,6 @@
 # Mooring Simulator Version 2
 
-This project is an first step for the evolution of [Mooring simulator](https://github.com/jgrelet/Mooring-simulator)
+This project is an evolution of [Mooring simulator](https://github.com/jgrelet/Mooring-simulator)
 
 ## Context
 Mooring simulator is an tools for the conception of sub surface Mooring devices.
