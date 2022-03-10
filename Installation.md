@@ -1,4 +1,14 @@
-Installation python environnement
+#Installation
+
+##Prequisites
+
+You must install the following tools:
+
+* [Visual Studio Code](https://code.visualstudio.com/)
+* [Git](https://git-scm.com/downloads)
+* [miniconda3](https://docs.conda.io/en/latest/miniconda.html)
+
+##Installation python environnement
 * install miniconda3 for python version 3.8
 * `conda create -n ms2 python=3.8`
 * `conda activate ms2`
