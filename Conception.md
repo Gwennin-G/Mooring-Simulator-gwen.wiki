@@ -1,3 +1,42 @@
 # Conception
+The goal of this new conception is to provide a adaptative structure for future evolution
 
 ![UML Representation of the conception](https://raw.githubusercontent.com/Gwennin-G/Mooring-Simulator-gwen/main/UML/MS2.png)
+
+## Facade
+
+Facade is the central class of this conception. It handle relation between the View part, the mooring and library model, and IO class.
+
+## Element
+
+Element are separate on three distincts types:
+* UnmodifiableElement : element which doesn't have adjustable parameters (Instruments, Shackle, ...)
+* RopeElement : element with a modifiable length (Ropes)
+* MassDependantElement : element with a modifiable mass (Anchors)
+
+Elements contains only the modifiable parameters and a relation to their factory to access their generals parameters.
+Every elements on a mooring are connected by links.
+
+## Factory
+
+Factories are constructor for element they contains every non modifiable parameters of the elements they can create.
+
+## Link
+
+Link allow to handle relation between element on a Mooring device
+
+## Mooring 
+
+Mooring manage element 
+
+## MooringManagement
+
+This class make an interface between mooring and facade.
+
+## Library
+
+Library contain and manage all the factory.
+
+## LibraryManagement
+
+This class make an interface between library and facade.
