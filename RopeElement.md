@@ -2,6 +2,7 @@
 ## Concept
 RopeElement Inherit of Element
 it manage specificity of Element which the length parameter could by modified.
+
 As other elements most of its parameters are generic and depends of its factory.
 ## Parameters
 ### Readable and Writable
@@ -18,4 +19,13 @@ As other elements most of its parameters are generic and depends of its factory.
 * tangentialDragCoeff : float value, detail the tangential drag coefficient of this element
 * stretchCoeff : list of three float value, detail stretch coefficient of this element.
 * breakingStretch : float value, detail the stretch supported before breaking
+## Function
+**RopeElement(factory, automatic, length)** :
+
+Parameters : 
+* factory : the factory which create this element
+* automatic : the Boolean which detail if the modification is automatic
+* length : the length of the element
+
+This function return a new specified element.
 
