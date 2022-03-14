@@ -11,7 +11,7 @@ Facade is the central class of this conception. It handle relation between the V
 
 Element are separate on three distincts types:
 * UnmodifiableElement : element which doesn't have adjustable parameters (Instruments, Shackle, ...)
-* RopeElement : element with a modifiable length (Ropes)
+* [RopeElement](https://github.com/Gwennin-G/Mooring-Simulator-gwen/wiki/RopeElement) : element with a modifiable length (Ropes)
 * MassDependantElement : element with a modifiable mass (Anchors)
 
 Elements contains only the modifiable parameters and a relation to their factory to access their generals parameters.
