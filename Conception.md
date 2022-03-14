@@ -21,6 +21,12 @@ Every elements on a mooring are connected by links.
 
 Factories are constructor for element they contains every non modifiable parameters of the elements they can create.
 
+Factory are separate on three types : 
+* UnmodifiableElmentFactory
+* [RopeElementFactory](https://github.com/Gwennin-G/Mooring-Simulator-gwen/wiki/RopeElementFactory)
+* MassDEpendantElemntFactory
+
+
 ## Link
 
 Link allow to handle relation between element on a Mooring device
