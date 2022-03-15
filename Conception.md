@@ -15,7 +15,7 @@ Facade is the central class of this conception. It handle relation between the V
 * [MassDependantElement](https://github.com/Gwennin-G/Mooring-Simulator-gwen/wiki/MassDependantElement) : element with a modifiable mass (Anchors)
 
 Elements contains only the modifiable parameters and a relation to their factory to access their generals parameters.
-Every elements on a mooring are connected by links.
+Every elements on a mooring are connected by [links](https://github.com/Gwennin-G/Mooring-Simulator-gwen/wiki/Link).
 
 ## Factory
 
@@ -29,7 +29,7 @@ Factory are separate on three types :
 
 ## Link
 
-Link allow to handle relation between element on a Mooring device
+[link](https://github.com/Gwennin-G/Mooring-Simulator-gwen/wiki/Link)allow to handle relation between element on a Mooring device
 
 ## Mooring 
 
