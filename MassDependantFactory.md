@@ -1,7 +1,7 @@
 # MassDependantElementFactory
 ## Concept
 MassDependantElementFactory Inherit of Factory
-this class manage specificity of creation of MassDependantElement.
+this class manage specificity of creation of [MassDependantElement](https://github.com/Gwennin-G/Mooring-Simulator-gwen/wiki/MassDependantElement).
 ## Parameters
 ### Only Readable
 * name : String value, detail the name of its type of created elements
