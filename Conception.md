@@ -9,7 +9,7 @@ Facade is the central class of this conception. It handle relation between the V
 
 ## Element
 
-Element are separate on three distincts types:
+[Element](https://github.com/Gwennin-G/Mooring-Simulator-gwen/wiki/Element) are separate on three distincts types:
 * [UnmodifiableElement](https://github.com/Gwennin-G/Mooring-Simulator-gwen/wiki/UnmodifiableElement) : element which doesn't have adjustable parameters (Instruments, Shackle, ...)
 * [RopeElement](https://github.com/Gwennin-G/Mooring-Simulator-gwen/wiki/RopeElement) : element with a modifiable length (Ropes)
 * [MassDependantElement](https://github.com/Gwennin-G/Mooring-Simulator-gwen/wiki/MassDependantElement) : element with a modifiable mass (Anchors)
@@ -33,7 +33,7 @@ Link allow to handle relation between element on a Mooring device
 
 ## Mooring 
 
-Mooring manage element 
+Mooring manage [Element](https://github.com/Gwennin-G/Mooring-Simulator-gwen/wiki/Element)
 
 ## MooringManagement
 
