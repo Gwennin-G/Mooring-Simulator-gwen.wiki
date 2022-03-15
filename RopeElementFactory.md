@@ -1,11 +1,8 @@
 # RopeElementFactory
 ## Concept
-RopeElement Inherit of Factory
+RopeElementFactory Inherit of Factory
 this class manage specificity of creation of RopeElement.
 ## Parameters
-### Readable and Writable
-* length : float value, detail the length of this element. If the length is change lengthIsAutomatic  change to false
-* lengthIsAutomatic : Boolean value, detail if the element's length could be modified automatedly
 ### Only Readable
 * name : String value, detail the name of its type of created elements
 * category : String value, detail the category of created elements
