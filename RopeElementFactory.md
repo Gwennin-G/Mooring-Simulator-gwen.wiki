@@ -1,7 +1,7 @@
 # RopeElementFactory
 ## Concept
 RopeElementFactory Inherit of Factory
-this class manage specificity of creation of RopeElement.
+this class manage specificity of creation of [RopeElement](https://github.com/Gwennin-G/Mooring-Simulator-gwen/wiki/RopeElement).
 ## Parameters
 ### Only Readable
 * name : String value, detail the name of its type of created elements
